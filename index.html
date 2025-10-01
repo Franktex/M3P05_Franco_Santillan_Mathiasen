@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú Restaurante</title>
+</head>
+<body>
+    <h1>Primeros</h1>
+    <ol>
+        <li>Gazpacho</li>
+        <li>Salmorejo</li>
+        <li>Ensaladilla rusa</li>
+        <li>Fabada asturiana</li>
+        <li>Cocido madrileño</li>
+    </ol>
+
+    <h2>Segundos</h2>
+    <ol>
+        <li>Rabo de toro</li>
+        <li>Cordero asado</li>
+        <li>Merluza a la romana</li>
+        <li>Pulpo a la gallega</li>
+        <li>Espaguetis a la carbonara</li>
+    </ol>
+
+    <button onclick="
+        var platoUno = prompt('Indique el número del PRIMER plato');
+        var platoDos = prompt('Indique el número del SEGUNDO plato');
+
+        var primerPlato;
+        switch(parseInt(platoUno)) {
+            case 1: primerPlato='Gazpacho'; break;
+            case 2: primerPlato='Salmorejo'; break;
+            case 3: primerPlato='Ensaladilla rusa'; break;
+            case 4: primerPlato='Fabada asturiana'; break;
+            case 5: primerPlato='Cocido madrileño'; break;
+            default: primerPlato='Opción inválida';
+        }
+
+        var segundoPlato;
+        switch(parseInt(platoDos)) {
+            case 1: segundoPlato='Rabo de toro'; break;
+            case 2: segundoPlato='Cordero asado'; break;
+            case 3: segundoPlato='Merluza a la romana'; break;
+            case 4: segundoPlato='Pulpo a la gallega'; break;
+            case 5: segundoPlato='Espaguetis a la carbonara'; break;
+            default: segundoPlato='Opción inválida';
+        }
+
+        alert(`Ha elegido de primer plato ${primerPlato} y de segundo plato ${segundoPlato}`);">Elegir Menú</button>
+</body>
+</html>
